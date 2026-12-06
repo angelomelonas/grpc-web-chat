@@ -17,7 +17,7 @@
     "vue": "^2.6.12",
     "vue-class-component": "^7.2.5",
     "vue-property-decorator": "^8.5.1",
-    "vuetify": "^2.6.10",
+    "vuetify": "^4.3.6",
     "vuex": "^3.5.1"
   },
   "devDependencies": {
@@ -30,7 +30,7 @@
     "babel-eslint": "^10.1.0",
     "eslint": "^5.16.0",
     "eslint-plugin-vue": "^5.2.3",
-    "eslint-plugin-vuetify": "^1.0.0-beta.7",
+    "eslint-plugin-vuetify": "^2.7.3",
     "sass": "^1.26.10",
     "sass-loader": "^9.0.3",
     "stylus": "^0.54.8",
